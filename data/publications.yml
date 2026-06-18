@@ -1,5 +1,10 @@
 name: Selected Publications
 source:
+  - title: "Value Functions as Supermartingale Certificates"
+    authors: Alessandro Abate, Daniel Contro, Mirco Giacobbe, Agustín Martínez-Suñé, Diptarko Roy
+    venue: "Symposium on AI Verification (**SAIV**)"
+    year: "2026"
+    url: "https://arxiv.org/abs/2605.31524"
   - title: "A Dynamic Temporal Logic for Quality of Service in Choreographic Models"
     authors: "Carlos G. Lopez Pombo, Agustín E. Martínez-Suñé, Emilio Tuosto"
     venues:
