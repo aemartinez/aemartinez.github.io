@@ -32,14 +32,34 @@ html, body {
     margin-bottom: 2.5rem;
 }
 
+.identity {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+}
+
 .profile-img {
     width: 112px;
     height: 112px;
     object-fit: cover;
-    float: left;
-    margin-right: 1.75rem;
-    margin-bottom: 1rem;
-    shape-outside: circle(50%);
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.identity-text h1 {
+    margin: 0;
+    font-size: 2.15rem;
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.identity-text .role {
+    margin: 0.4rem 0 0;
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.4;
 }
 
 .content-wrapper {
@@ -53,13 +73,8 @@ html, body {
 
 .content-wrapper p:first-of-type {
     margin-top: 0;
-}
-
-.content-wrapper p:nth-of-type(2),
-.content-wrapper p:nth-of-type(n+2) {
-    clear: both;
-    width: 100%;
-    max-width: 100%;
+    font-size: 1.28rem;
+    line-height: 1.55;
 }
 
 .container a,
@@ -146,18 +161,23 @@ h5 a:hover {
         font-size: 1.08rem;
     }
 
+    .identity {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
     .profile-img {
-        float: none;
-        display: block;
-        margin: 0 auto 1.25rem;
-        shape-outside: none;
+        margin: 0;
+    }
+
+    .identity-text h1 {
+        font-size: 1.85rem;
     }
 
     .content-wrapper p:first-of-type {
-        min-height: auto;
-    }
-
-    .content-wrapper p:nth-of-type(2) {
-        clear: none;
+        font-size: 1.18rem;
     }
 }

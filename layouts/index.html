@@ -4,7 +4,13 @@
   <section id="about">
     <div class="container">
       <div class="about-wrapper">
-        <img class="rounded-circle profile-img" src="{{ .Site.Params.avatar }}" alt="Responsive image">
+        <div class="identity">
+          <img class="rounded-circle profile-img" src="{{ .Site.Params.avatar }}" alt="Agustín Martínez Suñé">
+          <div class="identity-text">
+            <h1>Agustín Martínez Suñé</h1>
+            <p class="role">Science and Technology Lead at the <a href="https://aria.org.uk/">Advanced Research + Invention Agency (ARIA)</a></p>
+          </div>
+        </div>
         <div class="content-wrapper">
           {{ .Content }}
         </div>
