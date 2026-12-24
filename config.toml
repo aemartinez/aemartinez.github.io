@@ -1,6 +1,6 @@
 baseURL = "https://agusmartinez.ar/"
 languageCode = "en-US"
-title = "Agustín Martinez Suñé - Computer Science Ph.D. - AI Safety"
+title = "Agustín Martinez Suñé - Science and Technology Lead - ARIA"
 # Enable comments by entering your Disqus shortname
 disqusShortname = ""
 # Enable Google Analytics by entering your tracking code
@@ -13,7 +13,7 @@ theme = "hugo-sustain"
 [params]
   avatar = "img/profile.png"
   author = "Agustín Martinez Suñé"
-  description = "I obtained my Computer Science Ph.D. at the University of Buenos Aires, Argentina, where I developed formal methods for analyzing distributed systems."
+  description = "Science and Technology Lead at ARIA, working on the Safeguarded AI programme. Ph.D. in Computer Science from the University of Buenos Aires, specializing in formal methods and AI safety."
 
   # Custom assets can be linked with their paths relative to static/
   custom_css = ["css/custom.css"]
@@ -21,7 +21,7 @@ theme = "hugo-sustain"
 
 [params.social]
   Github        = "aemartinez"
-  Email         = "agusmartinez92@gmail.com"
+  Email         = "agustin.martinez@aria.org.uk"
   # Twitter       = "username"
   LinkedIn      = "agusms"
   # Stackoverflow = "username"
