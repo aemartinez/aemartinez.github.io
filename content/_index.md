@@ -1,7 +1,7 @@
 ---
 ---
 
-I work on [Safeguarded AI](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai), an R&D programme that aims to demonstrate a world where fleets of AI agents can model and verify critical software, hardware, and infrastructure.
+I work on [Safeguarded AI](https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai), a £59 million R&D programme that aims to demonstrate a world where fleets of AI agents can model and verify critical software, hardware, and infrastructure.
 
 Before ARIA, I was a Research Associate at the University of Oxford, working with the [OXCAV](https://oxcav.web.ox.ac.uk/) research group.
 
